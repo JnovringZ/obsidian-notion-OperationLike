@@ -1,0 +1,10 @@
+# Dependencies
+/node_modules/
+
+# Build output
+/main.js
+/dist/
+
+# OS / editor noise
+.DS_Store
+.claude/settings.local.json
